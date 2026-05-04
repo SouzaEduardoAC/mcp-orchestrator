@@ -32,7 +32,7 @@
     "@google/generative-ai": "^0.24.1",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "cors": "^2.8.6",
-    "dockerode": "^4.0.9",
+    "dockerode": "^5.0.0",
     "dotenv": "^17.2.4",
     "express": "^5.2.1",
     "openai": "^6.21.0",
